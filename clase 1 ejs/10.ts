@@ -1,0 +1,1 @@
+const entre = (num1 : number, num2 : number, num3 : number) : boolean => num2 > num1 && num2 < num3 ? true : false
